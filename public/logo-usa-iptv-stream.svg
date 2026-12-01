@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 40" width="210" height="40" role="img" aria-label="USA IPTV Stream logo">
+  <rect x="0" y="0" width="40" height="40" rx="9" fill="#071831"/>
+  <rect x="7" y="24" width="5" height="9" rx="1.5" fill="#ffffff"/>
+  <rect x="14.5" y="19" width="5" height="14" rx="1.5" fill="#ffffff"/>
+  <rect x="22" y="14" width="5" height="19" rx="1.5" fill="#ffffff"/>
+  <rect x="29.5" y="8" width="5" height="25" rx="1.5" fill="#ffa51f"/>
+  <text x="48" y="17" font-family="Sora, Inter, system-ui, sans-serif" font-size="15" font-weight="800" fill="#071831" letter-spacing="0.5">USA IPTV</text>
+  <text x="48" y="34" font-family="Sora, Inter, system-ui, sans-serif" font-size="15" font-weight="800" fill="#0284c7" letter-spacing="2.5">STREAM</text>
+</svg>
